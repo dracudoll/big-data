@@ -1,0 +1,4252 @@
+{
+  type: 'flow',
+  kind: 'artifact',
+  metadata: {
+    trifactaVersion: '10.6.0+8427062.20251114075505.4eeaede5',
+    exportedAt: '2026-05-31T05:17:59.094Z',
+    exportedBy: 916561,
+    uuid: '16c11c70-5cb0-11f1-a616-0148789a2078',
+    comment: '',
+    primaryFlowIds: [
+      2773025,
+    ],
+    edition: 'Dataprep',
+    lastMigration: '20220721085341',
+  },
+  data: {
+    artifacts: [],
+    connections: [],
+    flows: [
+      {
+        settings: {
+          optimize: 'default',
+          optimizers: {
+            columnPruning: 'enabled',
+            filterPushdown: 'enabled',
+            columnPruningOnSource: 'enabled',
+            filterPushdownOnSource: 'enabled',
+            joinPushdown: 'enabled',
+            expressionPushdown: 'enabled',
+            aggPushdown: 'enabled',
+            unionPushdown: 'enabled',
+            mergePushdown: 'enabled',
+            profilePushdown: 'enabled',
+            samplePushdown: 'enabled',
+            customJsUdfPushdown: 'enabled',
+            advancedPushdown: 'enabled',
+            filesToBigQuery: 'enabled',
+            filesToSnowflake: 'default',
+            CDWToFiles: 'enabled',
+            fullPushdown: 'default',
+          },
+          dbOverrides: {},
+        },
+        id: 2773025,
+        name: 'Rainier Climbs',
+        description: null,
+        defaultOutputDir: null,
+        fromExampleFlowHash: null,
+        fromExampleFlowName: null,
+        fromTemplateId: null,
+        flownodes: [
+          {
+            id: 15714054,
+            scriptId: 13945183,
+            flowNodeId: null,
+            wrangled: false,
+            referenceId: null,
+            sampleLoadLimit: null,
+          },
+          {
+            id: 15714055,
+            scriptId: 13945184,
+            flowNodeId: null,
+            wrangled: true,
+            referenceId: null,
+            sampleLoadLimit: null,
+          },
+          {
+            id: 15714056,
+            scriptId: 13945185,
+            flowNodeId: null,
+            wrangled: false,
+            referenceId: null,
+            sampleLoadLimit: null,
+          },
+          {
+            id: 15714057,
+            scriptId: 13945186,
+            flowNodeId: null,
+            wrangled: true,
+            referenceId: null,
+            sampleLoadLimit: null,
+          },
+        ],
+        notes: [],
+        flowgraphvertices: [
+          {
+            id: 25371966,
+            objectType: 'flownode',
+            objectId: 15714054,
+            x: 4,
+            y: 65,
+            width: null,
+            height: null,
+          },
+          {
+            id: 25371967,
+            objectType: 'flownode',
+            objectId: 15714055,
+            x: 244,
+            y: 65,
+            width: null,
+            height: null,
+          },
+          {
+            id: 25371969,
+            objectType: 'flownode',
+            objectId: 15714056,
+            x: 4,
+            y: 215,
+            width: null,
+            height: null,
+          },
+          {
+            id: 25371970,
+            objectType: 'flownode',
+            objectId: 15714057,
+            x: 244,
+            y: 215,
+            width: null,
+            height: null,
+          },
+          {
+            id: 25371968,
+            objectType: 'outputobject',
+            objectId: 2110527,
+            x: 484,
+            y: 65,
+            width: null,
+            height: null,
+          },
+        ],
+        flowedges: [
+          {
+            id: 12806433,
+            inFlowNodeId: 15714054,
+            inPortId: null,
+            outFlowNodeId: 15714055,
+            outPortId: null,
+          },
+          {
+            id: 12806434,
+            inFlowNodeId: 15714056,
+            inPortId: null,
+            outFlowNodeId: 15714057,
+            outPortId: null,
+          },
+          {
+            id: 12806448,
+            inFlowNodeId: 15714057,
+            inPortId: null,
+            outFlowNodeId: 15714055,
+            outPortId: 1,
+          },
+        ],
+        references: [],
+        flowrunparameteroverrides: [],
+        runparameters: [],
+        recipes: [
+          {
+            id: 13945183,
+            name: 'Dataset with Parameters',
+            description: null,
+            active: true,
+            nextPortId: 1,
+            steps: [
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    hidden: true,
+                  },
+                  kind: 'task',
+                  type: 'Load',
+                  parameters: {
+                    format: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'FormatBlob',
+                      parameters: {},
+                    },
+                    location: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'id://4775445',
+                    },
+                    enableLineage: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column1',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: 'original_datasource_4775445',
+                },
+                tableData: null,
+                portId: null,
+                id: 87949333,
+                hash: 'e308fba6ed95a49c8aba038d9a9869830150911f',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column1: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'SplitRows',
+                  parameters: {
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '\r\n',
+                    },
+                    col: {
+                      kind: 'column',
+                      type: 'Column',
+                      value: 'column1',
+                      relation: null,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949334,
+                hash: '49435ca14849ee2e63ebe7353ad1126e7f0139f9',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Datetime',
+                          'dd-mm-yy',
+                          'dd*shortMonth*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'dd-mm-yy',
+                            'dd*shortMonth*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'State',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Float',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Split',
+                  parameters: {
+                    col: {
+                      kind: 'column',
+                      type: 'Column',
+                      value: 'column1',
+                      relation: null,
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'on',
+                    },
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: ',',
+                    },
+                    limit: {
+                      kind: 'constant',
+                      type: 'Integer',
+                      value: 5,
+                    },
+                    quote: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column2',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column3',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column4',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column5',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column6',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column7',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949335,
+                hash: '9d64f64c1ea15d2355aca8c73dd5ba423f9d9f09',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Datetime',
+                          'dd-mm-yy',
+                          'dd*shortMonth*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'dd-mm-yy',
+                            'dd*shortMonth*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'State',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Float',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Set',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Wildcard',
+                          value: '*',
+                          annotations: {
+                            includeLineage: false,
+                            includeFileLineage: false,
+                          },
+                          relation: null,
+                        },
+                      ],
+                    },
+                    value: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'If',
+                      parameters: {
+                        true_expression: {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'Substitute',
+                          parameters: {
+                            ignoreCase: {
+                              kind: 'constant',
+                              type: 'Bool',
+                              value: false,
+                            },
+                            col: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'Trim',
+                              parameters: {
+                                col: {
+                                  kind: 'variable',
+                                  type: 'Variable',
+                                  value: 'col',
+                                },
+                              },
+                            },
+                            on: {
+                              kind: 'constant',
+                              type: 'Pattern',
+                              value: '{start}"|"{end}',
+                            },
+                            with: {
+                              kind: 'constant',
+                              type: 'String',
+                              value: '',
+                            },
+                          },
+                        },
+                        false_expression: {
+                          kind: 'variable',
+                          type: 'Variable',
+                          value: 'col',
+                        },
+                        predicate: {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'And',
+                          parameters: {
+                            lhs: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'StartsWith',
+                              parameters: {
+                                ignore_case: {
+                                  kind: 'constant',
+                                  type: 'Bool',
+                                  value: false,
+                                },
+                                lhs: {
+                                  annotations: {},
+                                  kind: 'func',
+                                  type: 'Trim',
+                                  parameters: {
+                                    col: {
+                                      kind: 'variable',
+                                      type: 'Variable',
+                                      value: 'col',
+                                    },
+                                  },
+                                },
+                                rhs: {
+                                  kind: 'constant',
+                                  type: 'String',
+                                  value: '"',
+                                },
+                              },
+                            },
+                            rhs: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'EndsWith',
+                              parameters: {
+                                ignore_case: {
+                                  kind: 'constant',
+                                  type: 'Bool',
+                                  value: false,
+                                },
+                                lhs: {
+                                  annotations: {},
+                                  kind: 'func',
+                                  type: 'Trim',
+                                  parameters: {
+                                    col: {
+                                      kind: 'variable',
+                                      type: 'Variable',
+                                      value: 'col',
+                                    },
+                                  },
+                                },
+                                rhs: {
+                                  kind: 'constant',
+                                  type: 'String',
+                                  value: '"',
+                                },
+                              },
+                            },
+                          },
+                        },
+                      },
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949336,
+                hash: '4d1cb69d98a255f97ff73ea1a026fd5a5e4c77f0',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Datetime',
+                          'dd-mm-yy',
+                          'dd*shortMonth*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'dd-mm-yy',
+                            'dd*shortMonth*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'State',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Float',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Replace',
+                  parameters: {
+                    with: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Wildcard',
+                          value: '*',
+                          annotations: {
+                            includeLineage: false,
+                            includeFileLineage: false,
+                          },
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'on',
+                    },
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '""',
+                    },
+                    global: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949337,
+                hash: '55b1810ccbf99112dc62c03b142617dd37013946',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      '#': {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Date: {
+                        type: [
+                          'Datetime',
+                          'dd-mm-yy',
+                          'dd*shortMonth*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'dd-mm-yy',
+                            'dd*shortMonth*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Route: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'State',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Size: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Summit: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      'Leader Zip Code': {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Float',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Header',
+                  parameters: {
+                    sanitize: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: false,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: '#',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Date',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Route',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Size',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Summit',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Leader Zip Code',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: {
+                  column2: '#',
+                  column3: 'Date',
+                  column4: 'Route',
+                  column5: 'Size',
+                  column6: 'Summit',
+                  column7: 'Leader Zip Code',
+                },
+                portId: null,
+                id: 87949338,
+                hash: '1ffaebe1d8533733a753f7c567fba4b9c4095dc5',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+            ],
+            dqScriptRules: [],
+          },
+          {
+            id: 13945184,
+            name: 'Dataset with Parameters',
+            description: null,
+            active: true,
+            nextPortId: 2,
+            steps: [
+              {
+                columnMetadata: {
+                  '#': {
+                    id: '7lz18zg',
+                  },
+                  Date: {
+                    id: '8yj08fr',
+                  },
+                  Route: {
+                    id: '9k82geg',
+                  },
+                  Size: {
+                    id: '8yjbz90',
+                  },
+                  Summit: {
+                    id: '9qd5izc',
+                  },
+                  'Leader Zip Code': {
+                    id: 'a7y60pg',
+                  },
+                  TRIFACTA__FILE_LINEAGE_INFO: {
+                    id: 'awzegdg',
+                  },
+                },
+                task: {
+                  annotations: {
+                    hidden: true,
+                  },
+                  kind: 'task',
+                  type: 'Load',
+                  parameters: {
+                    format: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'FormatBlob',
+                      parameters: {},
+                    },
+                    location: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'portId://null',
+                    },
+                    enableLineage: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column1',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: 'original_datasource_4775445',
+                },
+                tableData: null,
+                portId: null,
+                id: 87949339,
+                hash: '638ec68a41f07a53d12b3800de6381869347a4a2',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'DateFormat',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Date',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'dashdate',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949366,
+                hash: '3d840000b19cd8bdcfd4cf87ed5d71abfdeb529c',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  sum_Size: {
+                    id: '-4ma13al',
+                  },
+                  sum_Summit: {
+                    id: '-4hgxma1',
+                  },
+                },
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      sum_Size: {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      sum_Summit: {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Pivot',
+                  parameters: {
+                    limit: {
+                      kind: 'constant',
+                      type: 'Integer',
+                      value: 50,
+                    },
+                    group: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Date',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    value: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'Sum',
+                          parameters: {
+                            col: {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Size',
+                              relation: null,
+                            },
+                          },
+                          as: [
+                            'sum_Size',
+                          ],
+                        },
+                        {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'Sum',
+                          parameters: {
+                            col: {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Summit',
+                              relation: null,
+                            },
+                          },
+                          as: [
+                            'sum_Summit',
+                          ],
+                        },
+                      ],
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'sum_Size',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'sum_Summit',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949462,
+                hash: '0efde50f449c6ba87886a1dccaecf81bfed61910',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  'Summit rate': {
+                    id: '6kvl9o2',
+                  },
+                },
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      'Summit rate': {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Derive',
+                  parameters: {
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'single',
+                    },
+                    value: {
+                      annotations: {
+                        infix: false,
+                        parenthetical: false,
+                      },
+                      kind: 'func',
+                      type: 'Divide',
+                      parameters: {
+                        lhs: {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'sum_Summit',
+                          relation: null,
+                        },
+                        rhs: {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'sum_Size',
+                          relation: null,
+                        },
+                      },
+                    },
+                    as: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'Summit rate',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949463,
+                hash: '937a8b08f2368d2e3b87f38aa1a74c55481b58db',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  'Tasa de éxito': {
+                    id: '65g8e8c',
+                  },
+                },
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      'Tasa de éxito': {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Case',
+                  parameters: {
+                    condition: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'customConditions',
+                    },
+                    cases: {
+                      kind: 'matrix',
+                      type: 'Matrix',
+                      value: [
+                        {
+                          kind: 'array',
+                          type: 'Array',
+                          value: [
+                            {
+                              annotations: {
+                                infix: true,
+                                parenthetical: false,
+                              },
+                              kind: 'func',
+                              type: 'LessThan',
+                              parameters: {
+                                lhs: {
+                                  kind: 'constant',
+                                  type: 'Integer',
+                                  value: 1,
+                                },
+                                rhs: {
+                                  kind: 'column',
+                                  type: 'Column',
+                                  value: 'Summit rate',
+                                  relation: null,
+                                },
+                              },
+                            },
+                            {
+                              kind: 'constant',
+                              type: 'Integer',
+                              value: 1,
+                            },
+                          ],
+                        },
+                        {
+                          kind: 'array',
+                          type: 'Array',
+                          value: [
+                            {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'IsNull',
+                              parameters: {
+                                col: {
+                                  kind: 'column',
+                                  type: 'Column',
+                                  value: 'Summit rate',
+                                  relation: null,
+                                },
+                              },
+                            },
+                            {
+                              kind: 'constant',
+                              type: 'Integer',
+                              value: 0,
+                            },
+                          ],
+                        },
+                      ],
+                    },
+                    default: {
+                      kind: 'column',
+                      type: 'Column',
+                      value: 'Summit rate',
+                      relation: null,
+                    },
+                    as: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'Tasa de éxito',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949479,
+                hash: '3b2e95b9a434dcbf71d3504cfdea105e1e444cec',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  NAME: {
+                    id: 'kcbfgps',
+                  },
+                  ELEVATION: {
+                    id: 'j8u0s3q',
+                  },
+                  DATE: {
+                    id: 'kcb7rlp',
+                  },
+                  Multiday_precipitation_total: {
+                    id: 'l2vncx1',
+                  },
+                  Multiday_snowfall_total: {
+                    id: 'jvfae5s',
+                  },
+                  Precipitation_inches: {
+                    id: 'hin7043',
+                  },
+                  'Merged Precipitation': {
+                    id: 'ktbvxim',
+                  },
+                  Snowfall_inches: {
+                    id: 'l1v7u0u',
+                  },
+                  'Merged Snowfall': {
+                    id: 'luco52x',
+                  },
+                  Snow_depth: {
+                    id: 'ksb1ipm',
+                  },
+                  Temp_max: {
+                    id: 'lgkfl16',
+                  },
+                  Temp_min: {
+                    id: 'lgkfl88',
+                  },
+                  Temp_observed: {
+                    id: 'lskso5q',
+                  },
+                  Fog: {
+                    id: 'jxflghn',
+                  },
+                  TRIFACTA__FILE_LINEAGE_INFO: {
+                    id: 'lfnv1e2',
+                  },
+                },
+                task: {
+                  annotations: {
+                    hidden: true,
+                  },
+                  kind: 'task',
+                  type: 'Load',
+                  parameters: {
+                    location: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'portId://1',
+                    },
+                    format: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'FormatBlob',
+                      parameters: {},
+                    },
+                  },
+                  outputName: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                },
+                tableData: null,
+                portId: 1,
+                id: 87949482,
+                hash: '9f0108eaa927a2fee8789bd539b695a1b9988ddd',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      'Tasa de éxito': {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      DATE: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yy',
+                        ],
+                      },
+                      Date1: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yyyy',
+                        ],
+                      },
+                      sum_Size: {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      sum_Summit: {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      'Summit rate': {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      'Merged Precipitation': {
+                        type: [
+                          'Float',
+                        ],
+                      },
+                      'Merged Snowfall': {
+                        type: [
+                          'Float',
+                        ],
+                        lockDataType: true,
+                        originalType: [
+                          'Float',
+                        ],
+                      },
+                      Snow_depth: {
+                        type: [
+                          'Integer',
+                        ],
+                      },
+                      Temp_observed: {
+                        type: [
+                          'Integer',
+                        ],
+                      },
+                      Fog: {
+                        type: [
+                          'Integer',
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Join',
+                  parameters: {
+                    type: {
+                      kind: 'enumerable',
+                      type: 'Enumerable',
+                      value: 'left',
+                    },
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Tasa de éxito',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                          as: [
+                            'Tasa de éxito',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'DATE',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'DATE',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Date',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                          as: [
+                            'Date1',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'sum_Size',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                          as: [
+                            'sum_Size',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'sum_Summit',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                          as: [
+                            'sum_Summit',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Summit rate',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                          as: [
+                            'Summit rate',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Merged Precipitation',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'Merged Precipitation',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Merged Snowfall',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'Merged Snowfall',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Snow_depth',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'Snow_depth',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Temp_observed',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'Temp_observed',
+                          ],
+                        },
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Fog',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                          as: [
+                            'Fog',
+                          ],
+                        },
+                      ],
+                    },
+                    with: {
+                      kind: 'table',
+                      type: 'Table',
+                      value: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                    },
+                    table: {
+                      kind: 'table',
+                      type: 'Table',
+                      value: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                    },
+                    row: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'Equal',
+                      parameters: {
+                        lhs: {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Tasa de éxito',
+                          relation: 'table_a7f1e1d3f3fc9cdcb9eb7462e5d9cb9ac03ab510',
+                        },
+                        rhs: {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'DATE',
+                          relation: 'table_65e1776158090fcbb2490948b849757b8f457c9e',
+                        },
+                      },
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Tasa de éxito',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'DATE',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Date1',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'sum_Size',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'sum_Summit',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Summit rate',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Merged Precipitation',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Merged Snowfall',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Snow_depth',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Temp_observed',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Fog',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949483,
+                hash: '1cbc35acf0e438d4898cc63cccb1b072ae4fedaa',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+            ],
+            dqScriptRules: [],
+          },
+          {
+            id: 13945185,
+            name: 'rainier_weather.csv',
+            description: null,
+            active: true,
+            nextPortId: 1,
+            steps: [
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    hidden: true,
+                  },
+                  kind: 'task',
+                  type: 'Load',
+                  parameters: {
+                    format: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'FormatBlob',
+                      parameters: {},
+                    },
+                    location: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'id://4775446',
+                    },
+                    enableLineage: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column1',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: 'original_datasource_4775446',
+                },
+                tableData: null,
+                portId: null,
+                id: 87949369,
+                hash: '4372d975784610c2d315539933c4869e09a190a1',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column1: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'SplitRows',
+                  parameters: {
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '\r\n',
+                    },
+                    col: {
+                      kind: 'column',
+                      type: 'Column',
+                      value: 'column1',
+                      relation: null,
+                    },
+                    quote: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                    quoteEscapeChar: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949370,
+                hash: '3e9821a4b98bbaeb713a7a558e0dfd16e5285594',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'mm-dd-yy',
+                            'mm*dd*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column8: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column9: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column10: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column11: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column12: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column13: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Split',
+                  parameters: {
+                    col: {
+                      kind: 'column',
+                      type: 'Column',
+                      value: 'column1',
+                      relation: null,
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'on',
+                    },
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: ',',
+                    },
+                    limit: {
+                      kind: 'constant',
+                      type: 'Integer',
+                      value: 11,
+                    },
+                    quote: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column2',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column3',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column4',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column5',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column6',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column7',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column8',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column9',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column10',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column11',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column12',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column13',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949371,
+                hash: '69b579edb02bc2519e85fcab1f5f48e077c65267',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'mm-dd-yy',
+                            'mm*dd*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column8: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column9: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column10: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column11: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column12: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column13: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Set',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Wildcard',
+                          value: '*',
+                          annotations: {
+                            includeLineage: false,
+                            includeFileLineage: false,
+                          },
+                          relation: null,
+                        },
+                      ],
+                    },
+                    value: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'If',
+                      parameters: {
+                        true_expression: {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'Substitute',
+                          parameters: {
+                            ignoreCase: {
+                              kind: 'constant',
+                              type: 'Bool',
+                              value: false,
+                            },
+                            col: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'Trim',
+                              parameters: {
+                                col: {
+                                  kind: 'variable',
+                                  type: 'Variable',
+                                  value: 'col',
+                                },
+                              },
+                            },
+                            on: {
+                              kind: 'constant',
+                              type: 'Pattern',
+                              value: '{start}"|"{end}',
+                            },
+                            with: {
+                              kind: 'constant',
+                              type: 'String',
+                              value: '',
+                            },
+                          },
+                        },
+                        false_expression: {
+                          kind: 'variable',
+                          type: 'Variable',
+                          value: 'col',
+                        },
+                        predicate: {
+                          annotations: {},
+                          kind: 'func',
+                          type: 'And',
+                          parameters: {
+                            lhs: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'StartsWith',
+                              parameters: {
+                                ignore_case: {
+                                  kind: 'constant',
+                                  type: 'Bool',
+                                  value: false,
+                                },
+                                lhs: {
+                                  annotations: {},
+                                  kind: 'func',
+                                  type: 'Trim',
+                                  parameters: {
+                                    col: {
+                                      kind: 'variable',
+                                      type: 'Variable',
+                                      value: 'col',
+                                    },
+                                  },
+                                },
+                                rhs: {
+                                  kind: 'constant',
+                                  type: 'String',
+                                  value: '"',
+                                },
+                              },
+                            },
+                            rhs: {
+                              annotations: {},
+                              kind: 'func',
+                              type: 'EndsWith',
+                              parameters: {
+                                ignore_case: {
+                                  kind: 'constant',
+                                  type: 'Bool',
+                                  value: false,
+                                },
+                                lhs: {
+                                  annotations: {},
+                                  kind: 'func',
+                                  type: 'Trim',
+                                  parameters: {
+                                    col: {
+                                      kind: 'variable',
+                                      type: 'Variable',
+                                      value: 'col',
+                                    },
+                                  },
+                                },
+                                rhs: {
+                                  kind: 'constant',
+                                  type: 'String',
+                                  value: '"',
+                                },
+                              },
+                            },
+                          },
+                        },
+                      },
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949372,
+                hash: 'deee77fdbbc58d1dd5701ed629d3c4c9d9678ad5',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      column2: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                      column3: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column4: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'mm-dd-yy',
+                            'mm*dd*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column5: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column6: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column7: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column8: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column9: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column10: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column11: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column12: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      column13: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Replace',
+                  parameters: {
+                    with: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '"',
+                    },
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Wildcard',
+                          value: '*',
+                          annotations: {
+                            includeLineage: false,
+                            includeFileLineage: false,
+                          },
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'on',
+                    },
+                    on: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: '""',
+                    },
+                    global: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949373,
+                hash: '06a9521bda3b2213bd1b0f8bd3ece05aa8343883',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: null,
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      NAME: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                          [
+                            'Map',
+                          ],
+                        ],
+                      },
+                      ELEVATION: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      DATE: {
+                        type: [
+                          'Datetime',
+                          'mm-dd-yy',
+                          'mm*dd*yy',
+                        ],
+                        _likely_types: [
+                          [
+                            'Datetime',
+                            'mm-dd-yy',
+                            'mm*dd*yy',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Multiday_precipitation_total: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Multiday_snowfall_total: {
+                        type: [
+                          'String',
+                        ],
+                        _likely_types: [
+                          [
+                            'String',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Precipitation_inches: {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Snowfall_inches: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Snow_depth: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Temp_max: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Temp_min: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Temp_observed: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                      Fog: {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Header',
+                  parameters: {
+                    sanitize: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: false,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'NAME',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'ELEVATION',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'DATE',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Multiday_precipitation_total',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Multiday_snowfall_total',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Precipitation_inches',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Snowfall_inches',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Snow_depth',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Temp_max',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Temp_min',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Temp_observed',
+                        },
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'Fog',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: {
+                  column2: 'NAME',
+                  column3: 'ELEVATION',
+                  column4: 'DATE',
+                  column5: 'Multiday_precipitation_total',
+                  column6: 'Multiday_snowfall_total',
+                  column7: 'Precipitation_inches',
+                  column8: 'Snowfall_inches',
+                  column9: 'Snow_depth',
+                  column10: 'Temp_max',
+                  column11: 'Temp_min',
+                  column12: 'Temp_observed',
+                  column13: 'Fog',
+                },
+                portId: null,
+                id: 87949374,
+                hash: '1d4090e1db9e2cb96626537e1993f1990d4ca54a',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+            ],
+            dqScriptRules: [],
+          },
+          {
+            id: 13945186,
+            name: 'rainier weather',
+            description: null,
+            active: true,
+            nextPortId: 1,
+            steps: [
+              {
+                columnMetadata: {
+                  NAME: {
+                    id: '51agizf',
+                  },
+                  ELEVATION: {
+                    id: '5ulfw81',
+                  },
+                  DATE: {
+                    id: '51a8tvc',
+                  },
+                  Multiday_precipitation_total: {
+                    id: '4ff1om8',
+                  },
+                  Multiday_snowfall_total: {
+                    id: '2658tu3',
+                  },
+                  Precipitation_inches: {
+                    id: '685q61a',
+                  },
+                  Snowfall_inches: {
+                    id: '1xgucux',
+                  },
+                  Snow_depth: {
+                    id: '2y343cl',
+                  },
+                  Temp_max: {
+                    id: '4fkm8vp',
+                  },
+                  Temp_min: {
+                    id: '4fkm92r',
+                  },
+                  Temp_observed: {
+                    id: '31u4hnt',
+                  },
+                  Fog: {
+                    id: '4mxdxcm',
+                  },
+                  TRIFACTA__FILE_LINEAGE_INFO: {
+                    id: '7f1k2ed',
+                  },
+                },
+                task: {
+                  annotations: {
+                    hidden: true,
+                  },
+                  kind: 'task',
+                  type: 'Load',
+                  parameters: {
+                    format: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'FormatBlob',
+                      parameters: {},
+                    },
+                    location: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'portId://null',
+                    },
+                    enableLineage: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                    as: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'constant',
+                          type: 'String',
+                          value: 'column1',
+                        },
+                      ],
+                    },
+                  },
+                  outputName: 'original_datasource_4775446',
+                },
+                tableData: null,
+                portId: null,
+                id: 87949375,
+                hash: '1eb2054eb5a87fdc66a2036a716a5cc3ed6d290c',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'SetType',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Multiday_precipitation_total',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'Float',
+                    },
+                    lockDataType: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949381,
+                hash: 'b11dca623685b326aefd5f0b106d7a552658e4b3',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'SetType',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Multiday_snowfall_total',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'Float',
+                    },
+                    lockDataType: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949382,
+                hash: '7878be7f67188e759d037c157f5b4f4088a96624',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'SetType',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Snowfall_inches',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'Float',
+                    },
+                    lockDataType: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949383,
+                hash: '7c46ba5b899988f0d5b9332a2d56d2bf8161f9ce',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  'Merged Precipitation': {
+                    id: '-53v3ikx',
+                  },
+                },
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      'Merged Precipitation': {
+                        type: [
+                          'Float',
+                        ],
+                        _likely_types: [
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Derive',
+                  parameters: {
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'single',
+                    },
+                    value: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'Coalesce',
+                      parameters: {
+                        col: {
+                          kind: 'array',
+                          type: 'Array',
+                          value: [
+                            {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Multiday_precipitation_total',
+                              relation: null,
+                            },
+                            {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Precipitation_inches',
+                              relation: null,
+                            },
+                          ],
+                        },
+                      },
+                    },
+                    as: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'Merged Precipitation',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949385,
+                hash: '9261bdbf557d8a1c2244b92df7ee235526ccb898',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {
+                  'Merged Snowfall': {
+                    id: '4y4ew2p',
+                  },
+                },
+                task: {
+                  annotations: {
+                    outputColumnAnnotations: {
+                      'Merged Snowfall': {
+                        type: [
+                          'Integer',
+                        ],
+                        _likely_types: [
+                          [
+                            'Integer',
+                          ],
+                          [
+                            'Float',
+                          ],
+                          [
+                            'String',
+                          ],
+                          [
+                            'Phone',
+                          ],
+                          [
+                            'SSN',
+                          ],
+                        ],
+                      },
+                    },
+                  },
+                  kind: 'task',
+                  type: 'Derive',
+                  parameters: {
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'single',
+                    },
+                    value: {
+                      annotations: {},
+                      kind: 'func',
+                      type: 'Coalesce',
+                      parameters: {
+                        col: {
+                          kind: 'array',
+                          type: 'Array',
+                          value: [
+                            {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Snowfall_inches',
+                              relation: null,
+                            },
+                            {
+                              kind: 'column',
+                              type: 'Column',
+                              value: 'Multiday_snowfall_total',
+                              relation: null,
+                            },
+                          ],
+                        },
+                      },
+                    },
+                    as: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'Merged Snowfall',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949387,
+                hash: '129f3f3bcef3b4776d3eb6e04d40bf9f88727d4c',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'SetType',
+                  parameters: {
+                    col: {
+                      kind: 'array',
+                      type: 'Array',
+                      value: [
+                        {
+                          kind: 'column',
+                          type: 'Column',
+                          value: 'Merged Snowfall',
+                          relation: null,
+                        },
+                      ],
+                    },
+                    type: {
+                      kind: 'bundle',
+                      type: 'Bundle',
+                      value: 'Float',
+                    },
+                    lockDataType: {
+                      kind: 'constant',
+                      type: 'Bool',
+                      value: true,
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949388,
+                hash: '8e6a9b665be66352f6bcdc4d4fa7eea064c9aa81',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+              {
+                columnMetadata: {},
+                task: {
+                  annotations: {},
+                  kind: 'task',
+                  type: 'Comment',
+                  parameters: {
+                    comment: {
+                      kind: 'constant',
+                      type: 'String',
+                      value: 'estos pasos combinan tablas',
+                    },
+                  },
+                  outputName: null,
+                },
+                tableData: null,
+                portId: null,
+                id: 87949389,
+                hash: 'e74674ac599c07993b837741685f35df64d7b677',
+                pbemappingartifacts: [],
+                targetmappingartifacts: [],
+                udfscriptlines: [],
+                dependencies: [],
+              },
+            ],
+            dqScriptRules: [],
+          },
+        ],
+        outputobjects: [
+          {
+            id: 2110527,
+            execution: 'dataflow',
+            profiler: true,
+            flowNodeId: 15714055,
+            isAdhoc: true,
+            ignoreRecipeErrors: false,
+            name: null,
+            description: null,
+            publications: [],
+            writesettings: [
+              {
+                delim: ',',
+                id: 4135544,
+                path: 'gs://dataprep-staging-c90824bd-e0e3-4b4e-99c8-6d7303045796/student-00-12e0369cd226@qwiklabs.net/jobrun/Dataset with Parameters.csv',
+                action: 'create',
+                format: 'csv',
+                compression: 'none',
+                header: false,
+                asSingleFile: false,
+                prefix: null,
+                suffix: '_increment',
+                hasQuotes: true,
+                includeMismatches: true,
+                connectionId: null,
+                runParameters: [],
+              },
+            ],
+            sqlscripts: [],
+            outputobjectdataflowoptions: [
+              {
+                id: 34390302,
+                key: 'autoscalingAlgorithm',
+                value: 'THROUGHPUT_BASED',
+              },
+              {
+                id: 34390300,
+                key: 'machineType',
+                value: 'n1-standard-1',
+              },
+              {
+                id: 34390305,
+                key: 'maxNumWorkers',
+                value: '1000',
+              },
+              {
+                id: 34390301,
+                key: 'network',
+                value: '',
+              },
+              {
+                id: 34390304,
+                key: 'numWorkers',
+                value: '1',
+              },
+              {
+                id: 34390298,
+                key: 'region',
+                value: 'us-central1',
+              },
+              {
+                id: 34390303,
+                key: 'serviceAccount',
+                value: '',
+              },
+              {
+                id: 34390297,
+                key: 'subnetwork',
+                value: '',
+              },
+              {
+                id: 34390306,
+                key: 'usePublicIps',
+                value: 'true',
+              },
+              {
+                id: 34390299,
+                key: 'zone',
+                value: '',
+              },
+            ],
+            outputobjectsparkoptions: [],
+            outputobjectschemadriftoptions: [
+              {
+                id: 3523913,
+                key: 'schemaValidation',
+                value: 'true',
+              },
+              {
+                id: 3523914,
+                key: 'stopJobOnErrorsFound',
+                value: 'false',
+              },
+            ],
+          },
+        ],
+        datasources: [
+          {
+            path: '/climbs2006.csv',
+            bucket: 'qwiklabs-gcp-02-1f9b25251a96',
+            userinfo: null,
+            type: 'gs',
+            host: null,
+            hasDynamicBucket: false,
+            hasDynamicUserInfo: false,
+            hasDynamicHost: false,
+            isDynamicOrConverted: true,
+            id: 4775445,
+            dynamicPath: '/climbs2006.csv',
+            dynamicBucket: null,
+            dynamicHost: null,
+            dynamicUserInfo: null,
+            connectionId: null,
+            isSchematized: true,
+            isDynamic: true,
+            isConverted: false,
+            disableTypeInference: false,
+            hasStructuring: true,
+            hasSchemaErrors: false,
+            parsingScriptId: 13945183,
+            storageLocation: {
+              fullUri: 'gs://qwiklabs-gcp-02-1f9b25251a96/climbs2006.csv',
+              id: 77619216,
+              path: '/climbs2006.csv',
+              size: 55660,
+              type: 'gs',
+              bucket: 'qwiklabs-gcp-02-1f9b25251a96',
+              blobHost: null,
+              container: null,
+              hash: 'cfbb70e7023f0ebfe255c0ac617aa572110ff7d9',
+              host: null,
+              userinfo: null,
+            },
+            runParameters: [
+              {
+                id: 2097752,
+                type: 'path',
+                runParameterEdit: {
+                  insertionIndices: [
+                    {
+                      index: 15,
+                      order: 0,
+                    },
+                  ],
+                  value: {
+                    pattern: {
+                      wildcard: {},
+                      recursive: false,
+                    },
+                  },
+                  id: 2125827,
+                  overrideKey: null,
+                  description: null,
+                  isEnvironmentParameter: false,
+                },
+              },
+            ],
+          },
+          {
+            path: '/student-00-12e0369cd226@qwiklabs.net/upload/7cebc227-8a33-4119-8774-e63d239a350erainier_weather.csv',
+            bucket: 'dataprep-staging-c90824bd-e0e3-4b4e-99c8-6d7303045796',
+            userinfo: null,
+            type: 'gs',
+            host: null,
+            hasDynamicBucket: false,
+            hasDynamicUserInfo: false,
+            hasDynamicHost: false,
+            isDynamicOrConverted: false,
+            id: 4775446,
+            dynamicPath: null,
+            dynamicBucket: null,
+            dynamicHost: null,
+            dynamicUserInfo: null,
+            connectionId: null,
+            isSchematized: true,
+            isDynamic: false,
+            isConverted: false,
+            disableTypeInference: false,
+            hasStructuring: true,
+            hasSchemaErrors: false,
+            parsingScriptId: 13945185,
+            storageLocation: {
+              fullUri: 'gs://dataprep-staging-c90824bd-e0e3-4b4e-99c8-6d7303045796/student-00-12e0369cd226@qwiklabs.net/upload/7cebc227-8a33-4119-8774-e63d239a350erainier_weather.csv',
+              id: 77619358,
+              path: '/student-00-12e0369cd226@qwiklabs.net/upload/7cebc227-8a33-4119-8774-e63d239a350erainier_weather.csv',
+              size: 258170,
+              type: 'gs',
+              bucket: 'dataprep-staging-c90824bd-e0e3-4b4e-99c8-6d7303045796',
+              blobHost: null,
+              container: null,
+              hash: '3355264a118d8b28f3405f3f2e4b7845dd3070e6',
+              host: null,
+              userinfo: null,
+            },
+            runParameters: [],
+          },
+        ],
+        webhookflowtasks: [],
+      },
+    ],
+    udfscriptartifacts: [],
+  },
+  hash: 'JnN9nLSQmx62U/8nK0qrUrrOBaVKZHZD',
+}
